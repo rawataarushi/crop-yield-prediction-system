@@ -1,4 +1,4 @@
-🌾 Crop Yield Prediction System
+🌾 Crop Yield Prediction System : 
 A Machine Learning based web application that predicts crop yield based on environmental and agricultural factors such as rainfall, pesticides usage, temperature, crop type, and area.
 This project uses a trained Decision Tree Regression model and provides predictions through a Flask web interface.
 
