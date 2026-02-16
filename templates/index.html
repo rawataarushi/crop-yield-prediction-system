@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="static/styles.css">
+    <title>Crop Yield Prediction</title>
+  </head>
+  <body>
+    <div class="container my-5">
+      <h1 class="text-center text-primary">Crop Yield Prediction</h1>
+      <p class="text-center text-muted">Enter the details below to predict crop yield</p>
+
+      <form action="/predict" method="post" class="p-3 border rounded">
+        <div class="mb-3">
+          <label for="Year" class="form-label">Year</label>
+          <input type="number" class="form-control" name="Year" value="2013">
+        </div>
+        <div class="mb-3">
+          <label for="average_rain_fall_mm_per_year" class="form-label">Average Rainfall (mm/year)</label>
+          <input type="number" class="form-control" name="average_rain_fall_mm_per_year">
+        </div>
+        <div class="mb-3">
+          <label for="pesticides_tonnes" class="form-label">Pesticides (Tonnes)</label>
+          <input type="number" class="form-control" name="pesticides_tonnes">
+        </div>
+        <div class="mb-3">
+          <label for="avg_temp" class="form-label">Average Temperature (°C)</label>
+          <input type="number" class="form-control" name="avg_temp">
+        </div>
+        <div class="mb-3">
+          <label for="Area" class="form-label">Country</label>
+          <input type="text" class="form-control" name="Area">
+        </div>
+        <div class="mb-3">
+          <label for="Item" class="form-label">Crop Item</label>
+          <input type="text" class="form-control" name="Item">
+        </div>
+        <button type="submit" class="btn btn-primary w-100">Predict</button>
+      </form>
+
+      {% if prediction %}
+      <div class="mt-4 text-center">
+        <h3>Predicted Yield: {{ prediction }}</h3>
+      </div>
+      {% endif %}
+    </div>
+
+    
+  </body>
+</html>
+ 
